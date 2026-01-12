@@ -1,0 +1,30 @@
+# Local .terraform directories
+.terraform/
+.terraform.lock.hcl # lock file is generally committed, but can be ignored for specific team workflows
+
+# .tfstate files (terraform state)
+# NEVER commit your state file! It contains sensitive data and manages your infrastructure's current state.
+*.tfstate
+*.tfstate.*
+tfplan # Ignore plan files saved locally
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude all .tfvars files, which often contain sensitive data (e.g., passwords, private keys).
+# Environment-specific variable files should be managed securely, not in Git.
+*.tfvars
+*.tfvars.json
+
+# Ignore override files as they are usually used for local testing and should not be shared in version control.
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Optional: ignore graph output files
+*.dot
+
+# Optional: ignore a specific example override file if you wish to include others
+# !example_override.tf
